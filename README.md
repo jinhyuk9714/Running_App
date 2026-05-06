@@ -97,6 +97,10 @@ iOS 앱은 Xcode에서 `ios/RunningApp/RunningApp.xcodeproj`를 열어 실행합
 
 ## 성능과 운영 문서
 
+- Redis 캐싱으로 조회 API 응답 시간을 70~86% 단축한 기록이 `docs/PERFORMANCE.md`와 `docs/PERFORMANCE-COMPARISON.md`에 정리되어 있습니다.
+- k6 100 VU 기준 처리량을 약 29% 끌어올린 비교 결과를 성능 문서와 `k6/` 결과 JSON으로 남겼습니다.
+- 활동 저장 후 레벨, 챌린지, 플랜 진행률 계산을 Spring Event 기반 비동기 처리로 분리해 사용자 응답 경로와 후속 계산 경로를 나눴습니다.
+
 - `docs/PERFORMANCE.md`: 성능 개선 기록
 - `docs/PERFORMANCE-COMPARISON.md`: baseline/optimized 비교
 - `docs/DEPLOY_NCP.md`: NCP 배포 절차
